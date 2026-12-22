@@ -1,0 +1,12 @@
+{
+  "offset_group": -18000,
+  "day_index": 20809,
+  "commitment": "a8ece2a4fc4640536c500a8d41590055b48d05b5bfd89b62f95998ba340de850",
+  "window_open": 1797915600,
+  "anchor_round": 35036512,
+  "memo_signature": "36rcU6pEQ4SHXREJcJrif4mdE2jM1v7EBtAtvmRGG7HzccwJi2PRa2iL1VgecyDmtGw25EYvb4vwM3cVuRkRYDcv",
+  "memo_slot": 484459063,
+  "memo_block_time": 1797912003,
+  "window_close": 1798002000,
+  "drand_chain": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971"
+}
