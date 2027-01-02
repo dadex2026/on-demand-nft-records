@@ -1,0 +1,9 @@
+{
+  "offset_group": -18000,
+  "day_index": 20819,
+  "secret": "1acaa8704d86a93630051be9222faab356510ecf96a6a427b17202e626b4e11f",
+  "anchor_round": 35324512,
+  "memo_signature": "63NnHW6KSMWSUHvUBGbnbUim2nCYxAoJKXSpqFvE2cPVeajWKqsHcvp9SszAy2p74KYKn3FKHhSC7E7S4Fwk6X3V",
+  "round_signature": "b364348509ffbf16aa7ad85a202a288e558bc18c6bd1c2b70f4d6b6d52bf5af11e986b1aef1b63d335f33748f07b1b29",
+  "randomness": "045b4c5fddbb3a39a8e30d3d3cc94c00e59668b2211a2f39484243e254a1f54b"
+}
